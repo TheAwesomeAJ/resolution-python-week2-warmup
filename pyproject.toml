@@ -8,4 +8,4 @@ version = "0.0.1"
 dependencies = []
 
 [project.scripts]
-todo = "resolution_week2_warmup_theawesomeaj.main:main"
+book = "resolution_week2_warmup_theawesomeaj.main:main"
