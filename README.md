@@ -1,0 +1,1 @@
+# Resolution Python - Week 2 (Warmup)

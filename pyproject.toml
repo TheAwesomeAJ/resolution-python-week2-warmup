@@ -1,0 +1,11 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "resolution_week2_warmup_theawesomeaj"
+version = "0.0.1"
+dependencies = []
+
+[project.scripts]
+todo = "resolution_week2_warmup_theawesomeaj.main:main"
