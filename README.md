@@ -1,9 +1,9 @@
-# Resolution Python - Week 2 (Warmup)
+# Resolution Python - Week 2
 
 **For ISBN lookup (sort of all)**
 
 ```bash
-book lookup (isbn)
+book lookup (isbn) (--json, --text)
 ```
 
 **For Author Lookup**
@@ -16,4 +16,10 @@ book author (isbn)
 
 ```bash
 book pages (isbn)
+```
+
+**For Adding Book to Reading List**
+
+```bash
+book add (isbn) (priority)
 ```
