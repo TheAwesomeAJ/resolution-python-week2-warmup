@@ -3,10 +3,10 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "resolution_week2_warmup_theawesomeaj"
+name = "resolution_week2_theawesomeaj"
 version = "0.0.3"
 dependencies = []
 readme = "README.md"
 
 [project.scripts]
-book = "resolution_week2_warmup_theawesomeaj.main:main"
+book = "resolution_week2_theawesomeaj.main:main"
